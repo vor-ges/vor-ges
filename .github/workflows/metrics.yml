@@ -1,22 +1,25 @@
-name: GitHub Metrics
+name: Update Profile Cards
 
 on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  metrics:
+  cards:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-
     steps:
-      - name: Generate GitHub Metrics
-        uses: lowlighter/metrics@latest
+      - uses: actions/checkout@v7
+
+      - name: Render profile cards
+        uses: seijikohara/profile-cards-action@v1
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          filename: github-metrics.svg
-          base: header, activity
-          config_timezone: Asia/Tokyo
+          github-token: ${{ secrets.METRICS_TOKEN }}
+          username: vor-ges
+          cards: portfolio,languages
+          output-dir: assets
+          themes: light,dark
+          commit: true

@@ -1,12 +1,14 @@
-## GitHub Statistics
+### GitHub Portfolio
 
-![GitHub Stats](https://ghstats.dev/api/card?username=vor-ges)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio.dark.svg">
+  <img alt="GitHub Portfolio" src="./assets/portfolio.light.svg" width="100%">
+</picture>
 
-![Top Languages](https://ghstats.dev/api/langs?username=vor-ges&layout=compact)
-
-### GitHub Activity
-
-![GitHub Activity](./github-metrics.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg">
+  <img alt="Top Languages" src="./assets/languages.light.svg" width="100%">
+</picture>
 
 ---
 
